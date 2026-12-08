@@ -15,48 +15,55 @@
     20
   ],
   "boardSize": 25,
-  "totalWagered": 721,
-  "playerCount": 6,
-  "cacheUpdatedAt": "2026-12-07 07:48:52",
-  "updatedAt": "2026-12-07T07:48:52.678Z",
+  "totalWagered": 2082.71,
+  "playerCount": 7,
+  "cacheUpdatedAt": "2026-12-08 07:58:38",
+  "updatedAt": "2026-12-08T07:58:38.677Z",
   "entries": [
     {
       "rank": 1,
       "masked": "il***********es",
       "hash": "2a95a7b7ec061f7c",
-      "wagered": 548.32,
+      "wagered": 1102.11,
       "prize": 100
     },
     {
       "rank": 2,
-      "masked": "sa***********is",
-      "hash": "7fd76525599641f8",
-      "wagered": 156.12,
+      "masked": "du*****oy",
+      "hash": "aa29e84819f7901a",
+      "wagered": 807.76,
       "prize": 60
     },
     {
       "rank": 3,
-      "masked": "ea****rx",
-      "hash": "5b121b7064b2e1ef",
-      "wagered": 8.65,
+      "masked": "sa***********is",
+      "hash": "7fd76525599641f8",
+      "wagered": 156.12,
       "prize": 40
     },
     {
       "rank": 4,
-      "masked": "Zw********an",
-      "hash": "9958342cc01252d2",
-      "wagered": 7.69,
+      "masked": "ea****rx",
+      "hash": "5b121b7064b2e1ef",
+      "wagered": 8.65,
       "prize": 30
     },
     {
       "rank": 5,
-      "masked": "Vr***an",
-      "hash": "c22ac3fc4ac5deec",
-      "wagered": 0.18,
+      "masked": "Zw********an",
+      "hash": "9958342cc01252d2",
+      "wagered": 7.85,
       "prize": 20
     },
     {
       "rank": 6,
+      "masked": "Vr***an",
+      "hash": "c22ac3fc4ac5deec",
+      "wagered": 0.18,
+      "prize": 0
+    },
+    {
+      "rank": 7,
       "masked": "Jo**********ng",
       "hash": "f030357b290e1299",
       "wagered": 0.04,
